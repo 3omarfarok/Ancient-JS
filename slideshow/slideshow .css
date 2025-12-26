@@ -1,0 +1,23 @@
+
+    
+body{
+    background-color: rgb(34, 49, 77);
+}
+h1{
+    color: white;
+}
+.container{
+    margin: 17px 511px;
+   
+    position: absolute;
+    padding: 8px;
+}
+img{
+    height: 300px;
+    width: 300px;
+    border: 1.5px gainsboro solid;
+    box-shadow: 1px 1px 8px 2px gainsboro;
+}
+h1{
+    text-align: center;
+}

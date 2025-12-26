@@ -1,0 +1,55 @@
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .dark{
+            background-color: rgb(56, 55, 55);
+            color: aliceblue;
+        }
+    </style>
+</head>
+<body>
+    <button onclick="myFun(), darkmode()">get</button>
+    <p id="info">Lorem ipsum dolor sit amet consectetur adipisicing elit.
+         Nobis exercitationem quisquam repellendus odio tempora 
+         quam? In esse velit eveniet aut nisi. Beatae sed, blanditiis
+          eaque tenetur veniam dolore optio fugit.</p>
+          <script>
+            function myFun(){
+                var dive= document.getElementById("info");
+                if (dive.style.display == "block") {
+                    dive.style.display = "none"
+                }
+                else{
+                    dive.style.display = "block"
+                }
+             }
+             var para= document.createElement('p');
+             para.innerText=("lorem");
+             document.body.appendChild(para);
+
+            // var btn =document.createElement('button');
+            // btn.innerHTML=('submit');
+            // documnt.body.appendChild(btn);
+
+            for (let i = 0; i < 10;  i++) {
+               document.write(`  <button> button ${i} </button>  `)
+                
+            }
+            function darkmode() {
+            document.body.classList.toggle('dark')
+            documnt.body.style.transition='all 2s'
+        }
+        para.addEventListener("click",() => {
+            alert("fsjogjso")
+        })
+            n
+            // arrow function =>
+          </script>
+          <!-- on mouse down event
+        lisnting event-->
+</body>
+</html>

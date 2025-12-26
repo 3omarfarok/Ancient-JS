@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        *{
+            margin: 0;
+        }
+        h1{
+            background-color: #4e80d8;
+            text-align: center;
+            color: white;
+        }
+        .container{
+            background-color: #eee;
+            border-radius: 12px;
+            border: 0;
+            width: 1000px;
+            padding: 18px;
+            margin:  150px auto 0px ;
+
+        }
+        #lorem2{
+            font-size: x-large;
+            color: #4e80d8;
+        }
+        #para2{
+            font-size: x-large;
+            color: #4e80d8;
+        }
+        #text2{
+            font-size: x-large;
+            color: #4e80d8;
+        }
+        .open{
+            display: flex;
+            justify-content: space-between;
+            font-size: x-large;
+            padding: 12px;
+        }
+        button{
+            padding: 12px;
+            font-size: xx-large;
+        }
+    </style>
+    <title>By:Farok</title>
+</head>
+<body>
+    <h1>
+        We school
+    </h1>
+    <div class="container">
+        <div class="open">
+            <p id="lorem1">About we school for applied Techonology</p>
+            <button id="btn1" onclick="funa()"> + </button>
+        </div>
+            <p id="lorem2">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Est labore exercitationem blanditiis
+                 
+            </p>
+        
+       
+        <hr>
+        <div class="open">
+            <p id="para1">Departments of  WE School of applied Techonology</p>
+        <button id="btn2" onclick="funac()"> + </button>
+        </div>
+        <p id="para2">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Est labore exercitationem blanditiis
+            
+        </p>
+        
+        
+        <hr>
+        <div class="open">
+            <p id="text1">Where is WE School of Applied Techonology</p>
+            <button id="btn3" onclick="funact()"> + </button>
+        </div>
+            <p id="text2">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Est labore exercitationem blanditiis
+            </p>
+        
+        <hr>
+    </div>
+    <script>
+        lorem2.style.display="none"
+        function funa() {
+        var lorem1 = document.getElementById("lorem1");
+        var btn = document.getElementById("btn");
+        var lorem2 = document.getElementById("lorem2");
+        if (lorem2.style.display=="none") {
+            lorem2.style.display="block";
+        } else {
+            lorem2.style.display="none";
+        }
+    }
+        para2.style.display="none"
+        function funac() {
+        var para1 = document.getElementById("para1");
+        var btn2 = document.getElementById("btn2");
+        var para2 = document.getElementById("para2");
+        if (para2.style.display=="none") {
+            para2.style.display="block";
+        } else {
+            para2.style.display="none";
+        }
+    }
+        text2.style.display="none"
+        function funact() {
+        var text1 = document.getElementById("text1");
+        var btn3 = document.getElementById("btn3");
+        var text2 = document.getElementById("text2");
+        if (text2.style.display=="none") {
+            text2.style.display="block";
+        } else {
+            text2.style.display="none";
+        }
+    }
+    </script>
+</body>
+</html>
